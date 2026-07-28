@@ -1,0 +1,33 @@
+[project]
+name = "flow-prior"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "einops>=0.8.2",
+    "equinox==0.13.8",
+    "jax==0.11.0",
+    "jaxtyping>=0.3.11",
+    "matplotlib>=3.11.1",
+    "numpy>=2.5.1",
+    "optax>=0.2.8",
+    "orbax-checkpoint>=0.12.1",
+    "pandas>=3.0.5",
+]
+
+[project.optional-dependencies]
+cuda = ["jax[cuda12]"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.15.22",
+]

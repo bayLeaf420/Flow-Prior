@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: flow-prior
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: einops>=0.8.2
+Requires-Dist: equinox==0.13.8
+Requires-Dist: jax==0.11.0
+Requires-Dist: jaxtyping>=0.3.11
+Requires-Dist: matplotlib>=3.11.1
+Requires-Dist: numpy>=2.5.1
+Requires-Dist: optax>=0.2.8
+Requires-Dist: orbax-checkpoint>=0.12.1
+Requires-Dist: pandas>=3.0.5
+Provides-Extra: cuda
+Requires-Dist: jax[cuda12]; extra == "cuda"
